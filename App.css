@@ -1,0 +1,69 @@
+/* Main layout */
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Chat box */
+.chat-container {
+  width: 350px;
+  margin: auto;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Messages area */
+.messages {
+  max-height: 250px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+/* Individual message */
+.message {
+  background: #e7f1ff;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+/* Empty state */
+.empty {
+  color: #888;
+  text-align: center;
+}
